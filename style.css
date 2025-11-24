@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cadetblue;
+}
+#container{
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 15px;
+    width: 400px;
+    margin: 20px auto;
+    justify-content: center;
+    border-radius: 12px;
+}
+#inp{
+    text-align: center;
+    width: 100px ;
+    margin-top: 20px;
+    height: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: none;
+}
+#roll{
+    padding: 6px 8px;
+    border: 0;
+    background-color: chartreuse;
+    color:black;
+    border-radius: 12px;
+    cursor: pointer;
+}#roll:hover{
+    background-color: rgb(138, 228, 47);
+}
+#roll:active{
+    background-color: rgb(77, 127, 27);
+}
+
+#dice-num{
+    margin-bottom: 20px;
+}
